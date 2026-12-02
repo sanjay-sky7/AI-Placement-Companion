@@ -1,0 +1,8 @@
+node_modules
+.venv
+.git
+.env
+data
+preview
+__pycache__
+*.sqlite*
